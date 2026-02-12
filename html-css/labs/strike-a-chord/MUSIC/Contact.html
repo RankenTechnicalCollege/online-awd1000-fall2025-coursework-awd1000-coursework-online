@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<!--
+Student Name: Elizabeth Ahart
+File Name: Contact
+Todays Date: 09/27/2025
+-->
+<html lang="en">
+    <head>
+        <title>STRIKE A CHORD CONTACT</title>
+         <meta charset="utf-8">
+         <link rel="stylesheet" href="css/styles.css">
+          <link href="https://fonts.googleapis.com/css?family=DMSerifDisplay" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=RobotoCondensed" rel="stylesheet">
+    </head>
+    <body>
+          <!--mobile nav-->
+        <nav class="mobile-nav">
+            <div id="menu-links">
+                <a href="index.html">home</a>
+                <a href="lessons.html">lessons</a>
+                <a href="instructors.html">instructors</a>
+                <a href="rentals.html">rental</a>
+                <a href="Contact.html">contact</a>
+            </div>
+        </nav>
+            <a class="menu-icon" onclick="hamburger()">
+                <div>&#9776;</div>
+            </a>
+
+    <header>
+        <span class="tablet-desk">&#9836;STrike A Chord &#9836;</span>
+    </header>
+    <nav class="tab-desk">
+          <ul>
+            <li><a href="index.html">&nbsp;&#9836; home </a></li>
+
+            <li><a href="lessons.html">&nbsp; lessons &nbsp;&#9836;</a></li>
+
+            <li><a href="instructors.html">&nbsp; instructors &nbsp;&#9836;</a></li>
+
+            <li><a href="rental.html">&nbsp; rentals &nbsp;&#9836;</a></li>
+
+            <li><a href="Contact.html">&nbsp; contact &nbsp;&#9836;</a></li>
+        </ul>
+
+    </nav>
+
+    <!--Use the main Area to add the main Content to the webpage-->
+    <!--I think the Div element is the biggest and best of all elements , i guess you could use a <tag> element or the <section> element there is also a line break<br> element , but only section or <div> element will give me the pre existing outline of the wireFrame-->
+
+    <main>
+        <div id="hero" class="tablet-desk">
+             <img src="images/music-notes.png" alt=" music  notes" width="333" height="102">
+        </div>
+        <div id="contact">
+            <h2>Contact Us To Schedule Your First Lesson.</h2>
+            <p class="tel-link mobile"><a href="tel:+1814555-9228">telephone</a></p>
+            <p class="tab-desk">(814)-555-9228</p>
+            <p class="email-link">EMAIL <a href="mailto:lessons@strikeachord.net">Email link Contact US</a></p>
+
+        </div>
+        <div id="form">
+            <h2>Complete the form below and one of our staff members will contact you.</h2>
+            <form class="form-grid">
+                <fieldset>
+                    <legend>Customer Information</legend>
+                    <label for="fName">First Name:</label>
+                    <input type="text" name="fName" id="fName">
+
+                    <label for="lName">Last Name:</label>
+                    <input type="text" name="lName" id="lName">
+
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="email">
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" name="phone" id="phone">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Musical Interest</legend>
+                    <p>I am interested in:</p>
+                    <label for="Guitarles"><input type="checkbox" name="interest" id="Guitarles" value="Guitar Lessons">Guitar-Lessons </label>
+                    <label for="pianoles"><input type="checkbox" name="interest" id="pianoles" value="Piano lessons">Piano-lessons</label>
+                    <label for="violinles"><input type="checkbox" name="interest" id="violinles" value="violin lessons">Violin Lessons</label>
+                    <label for="rent"><input type="checkbox" name="interest" id="rent" value="rental equipment">Rental-Equipment</label>
+                </fieldset>
+                <button type="submit" id="submit" value="submit" class="btn">submit</button>
+            </form>
+        </div>
+
+    </main>
+    <footer>
+        <p>&copy; Copyrights 2021 All Rights Reserved</p>
+        <p><a href="mailto:lessons@strikeachord.net">Email</a></p>
+        <p>We are Located at 1122 Music Lane Chicago,Il 60007</p>
+        <iframe class="map" src="https://mapq.st/3N096bo" title="Chicago">
+        </iframe>
+
+    </footer>
+
+
+
+
+
+
+</body>
+
+</html>
